@@ -1,0 +1,18 @@
+[
+  {
+    "question": "hello",
+    "answer": "Hi! How can I help you?"
+  },
+  {
+    "question": "what is nlp",
+    "answer": "Natural Language Processing is a field of AI that helps computers understand human language."
+  },
+  {
+    "question": "what is bert",
+    "answer": "BERT is a transformer-based model developed by Google for understanding context in language."
+  },
+  {
+    "question": "bye",
+    "answer": "Goodbye! Have a great day."
+  }
+]
